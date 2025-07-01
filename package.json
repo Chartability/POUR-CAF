@@ -1,9 +1,10 @@
 {
   "dependencies": {
+    "json-2-csv": "^5.5.9",
     "json2md": "^1.12.0",
     "showdown": "^2.0.3"
   },
   "scripts": {
-    "build": "node scripts/generate_markdown && node scripts/generate_html && node scripts/generate_docx"
+    "build": "node scripts/generate_markdown && node scripts/generate_html && node scripts/generate_docx && node scripts/generate_csv"
   }
 }
