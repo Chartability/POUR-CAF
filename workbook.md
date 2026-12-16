@@ -336,7 +336,7 @@ _This heuristic is synthesized from community practices_.
 __Description__: Use of white space and other forms of padded, structured spacing should be appropriate. Too much or too little white space on charts with intervals (like a bar chart with thin bars and large gaps or vice a versa) can cause perceivable and understandable issues.
 
 
-__Good example__: [https://towardsdatascience.com/data-visualisation-principles-part-1-white-space-text-and-colour-13f520f90ce9](https://towardsdatascience.com/data-visualisation-principles-part-1-white-space-text-and-colour-13f520f90ce9)
+__Good example__: [https://web.archive.org/web/20210625173544/https://towardsdatascience.com/data-visualisation-principles-part-1-white-space-text-and-colour-13f520f90ce9](https://web.archive.org/web/20210625173544/https://towardsdatascience.com/data-visualisation-principles-part-1-white-space-text-and-colour-13f520f90ce9)
 
 
 __Cited community practice__: [https://www.calliaweb.co.uk/whitespace-not-just-a-waste-of-space](https://www.calliaweb.co.uk/whitespace-not-just-a-waste-of-space)
@@ -546,7 +546,7 @@ _This heuristic is synthesized from standards_.
 __Description__: Interactive elements that can be targeted by a mouse or touch pointer interaction should have a minimum size of at least 24px x 24px. If elements are scaled according to data values (such as a scatterplot or otherwise), then alternative means must be provided to select, activate, or otherwise interact with the information or task that the element represents.
 
 
-__Good example__: [https://projects.fivethirtyeight.com/435-representatives/](https://projects.fivethirtyeight.com/435-representatives/)
+__Good example__: [https://web.archive.org/web/20250306210226/https://projects.fivethirtyeight.com/435-representatives/](https://web.archive.org/web/20250306210226/https://projects.fivethirtyeight.com/435-representatives/)
 
 
 __Cited standard__: [https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)
@@ -718,7 +718,7 @@ _This heuristic is synthesized from research_.
 __Description__: Metrics or variables must not be misleading or undefined. Chart must not lie and data (and source) must be defined. Metadata, metrics, calculations, and variables must be defined.
 
 
-__Good example__: [https://www.wgbh.org/foundation/ncam/guidelines/effective-practices-for-description-of-science-content-within-digital-talking-books](https://www.wgbh.org/foundation/ncam/guidelines/effective-practices-for-description-of-science-content-within-digital-talking-books)
+__Good example__: [https://www.wgbh.org/ncam-resources/2026-08-11/effective-practices-for-description-of-science-content-introduction](https://www.wgbh.org/ncam-resources/2026-08-11/effective-practices-for-description-of-science-content-introduction)
 
 
 __Cited research__: [NCAM, Diagram Center](NCAM, Diagram Center)
@@ -793,7 +793,7 @@ _This heuristic is synthesized from community practices_.
 __Description__: All controls provided must not be irrelevant to the message, question, or task of the chart. Chart's interactive scope and functionality must not be too broad. The chart should if it can have irrelevant functionality removed.
 
 
-__Cited community practice__: [https://inclusivedesignprinciples.org/#add-value](https://inclusivedesignprinciples.org/#add-value)
+__Cited community practice__: [https://inclusivedesignprinciples.info/#add-value](https://inclusivedesignprinciples.info/#add-value)
 
 
 <details><summary><i>Notes (select to expand)</i></summary><p>This one is actually quite hard to find good example articles for because it seems so obvious. Clearly, one might think, we should not have controls and functionality that are effectively useless or excessively taxing to use. Every component, module, widget, and control we provide should add value. Despite this seeminly apparent requirement, in the our past auditing and industry work we have found that many cognitive barriers exist when interactive data visualization tools and applications have more controls than are necessary for the task. This seems like an easy paper or blog waiting to be written! (See: any dashboard in Tableau. They are all able to drag-select, click, and hover even when those interactive features provide virtually no value to the user. Tableau, especially has a problematic interaction-by-default approach.)</p></details>
@@ -892,10 +892,10 @@ _This heuristic is synthesized from research_.
 __Description__: A table must be provided that contains a human-readable version of the data the chart is based on. This may be excluded if the chart title, summary, context, or annotations are sufficient at conveying all relevant information contained in the chart.
 
 
-__Good example__: [https://www.wgbh.org/foundation/ncam/guidelines/effective-practices-for-description-of-science-content-within-digital-talking-books](https://www.wgbh.org/foundation/ncam/guidelines/effective-practices-for-description-of-science-content-within-digital-talking-books)
+__Good example__: [https://www.wgbh.org/ncam-resources/2026-08-11/effective-practices-for-description-of-science-content-introduction](https://www.wgbh.org/ncam-resources/2026-08-11/effective-practices-for-description-of-science-content-introduction)
 
 
-__Cited research__: [https://www.wgbh.org/foundation/ncam/guidelines/effective-practices-for-description-of-science-content-within-digital-talking-books](https://www.wgbh.org/foundation/ncam/guidelines/effective-practices-for-description-of-science-content-within-digital-talking-books)
+__Cited research__: [https://www.wgbh.org/ncam-resources/2026-08-11/effective-practices-for-description-of-science-content-introduction](https://www.wgbh.org/ncam-resources/2026-08-11/effective-practices-for-description-of-science-content-introduction)
 
 
 <details><summary><i>Notes (select to expand)</i></summary><p>Supplying a table is supported by empirical research via the Diagram Center/NCAM but has also largely been adopted by attempts by the community wishing to bypass Section 508 difficulties making a chart or graph accessible. Tables are often used to fully replace charts, argued as if they are equivalent experiences. Chartability does not take this design position (having a table doesn't mean everything else about a chart can pass). I've discussed in the past that tables are not enough, especially from an interactivity and navigation perspective because chart structures can represent relationships that are non-tabular. See: "Information cannot be navigated according to narrative or structure." The Design System for the US Government states that while a table might provide equivalent access to the data, "a data table does not provide an equivalent narrative to a visualization," which is an important distinction. See: https://designsystem.digital.gov/components/data-visualizations/</p></details>
@@ -1165,7 +1165,7 @@ _This heuristic is synthesized from community practices_.
 __Description__: Use of space should appropriately handle extreme difference or similarity in the data. Both extreme quantitative differences and similarities can produce unreadable charts. If chart elements are squished into margins due to outliers or together by too much similarity, this fails. Chart must automatically handle these issues or else it must be made clear to the user through annotations what is happening. If data is dynamic or producing automatic annotations is not possible, then chart must provide a way for the user to sort, divide, or filter the chart space on their own.
 
 
-__Good example__: [https://towardsdatascience.com/data-visualisation-principles-part-1-white-space-text-and-colour-13f520f90ce9](https://towardsdatascience.com/data-visualisation-principles-part-1-white-space-text-and-colour-13f520f90ce9)
+__Good example__: [https://web.archive.org/web/20210625173544/https://towardsdatascience.com/data-visualisation-principles-part-1-white-space-text-and-colour-13f520f90ce9](https://web.archive.org/web/20210625173544/https://towardsdatascience.com/data-visualisation-principles-part-1-white-space-text-and-colour-13f520f90ce9)
 
 
 <details><summary><i>Notes (select to expand)</i></summary><p>Real data is often horrible. In analytical environments, especially those where a chart format is chosen and expected to display data that is the result of a user's interaction with parameters and filters, this problem becomes common. Charts must be adaptive and flexible to the extrema in the data (grow or change to fit new parameters) but also should recognize when parameters result in data that completes for the same space (mentioned in another heuristic). If two lines are so close together that it is almost impossible to see the difference between them, a new chart type might need to be chosen or some filtering should take place instead.</p></details>
@@ -1233,7 +1233,7 @@ _This heuristic is synthesized from standards_.
 __Description__: Longer, video-style or explanatory animations must have pause, stop, and start controls. Specifically, animations lasting more than 2 seconds or any looping animations must be able to be paused or stopped. Animations used to communicate transitions in the state of the data that last more than 2 seconds must provide a way for the user to start over.
 
 
-__Cited standard__: [https://inclusivedesignprinciples.org/#give-control](https://inclusivedesignprinciples.org/#give-control)
+__Cited standard__: [https://inclusivedesignprinciples.info/#give-control](https://inclusivedesignprinciples.info/#give-control)
 
 
 <details><summary><i>Notes (select to expand)</i></summary><p>See: 2.2.1, 2.2.2, 2.2.4, 2.3.3</p></details>
@@ -1256,7 +1256,7 @@ _This heuristic is synthesized from standards_.
 __Description__: Scrolling experiences must provide a way to be adjusted or opted out of. Infinite scrolling, parallax scrolling, and “scrollytelling” experiences must come with the ability to be turned off or used optionally, with an option like “load more” or “next” in its place for keyboard only users.
 
 
-__Cited standard__: [https://inclusivedesignprinciples.org/#give-control](https://inclusivedesignprinciples.org/#give-control)
+__Cited standard__: [https://inclusivedesignprinciples.info/#give-control](https://inclusivedesignprinciples.info/#give-control)
 
 
 <details><summary><i>Notes (select to expand)</i></summary><p>See: 2.2.1, 2.2.2, 2.2.4, 2.3.3</p></details>
